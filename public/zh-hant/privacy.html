@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <script>try{var t=localStorage.getItem('medx-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <script src="../assets/site.js" defer></script>
   <title>Med-X 隱私權政策</title>
-  <meta name="description" content="了解 Med-X 如何保護你的醫療記錄、Apple 健康資料、Apple Intelligence 處理及可選診斷回饋。">
+  <meta name="description" content="了解 Med-X 如何保護你的醫療記錄、本機模型與 Apple Intelligence 處理、Apple 健康資料及可選診斷回饋。">
   <link rel="canonical" href="https://med-x.org/zh-hant/privacy.html">
   <link rel="alternate" hreflang="en" href="https://med-x.org/privacy.html">
   <link rel="alternate" hreflang="zh-Hans" href="https://med-x.org/zh-hans/privacy.html">
@@ -15,7 +18,7 @@
   <link rel="icon" type="image/png" href="../assets/img/icon-dark.png">
   <link rel="apple-touch-icon" href="../assets/img/icon-dark.png">
   <meta property="og:title" content="Med-X 隱私權政策">
-  <meta property="og:description" content="了解 Med-X 如何保護你的醫療記錄、Apple 健康資料、Apple Intelligence 處理及可選診斷回饋。">
+  <meta property="og:description" content="了解 Med-X 如何保護你的醫療記錄、本機模型與 Apple Intelligence 處理、Apple 健康資料及可選診斷回饋。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://med-x.org/zh-hant/privacy.html">
   <meta property="og:image" content="https://med-x.org/assets/img/icon-dark.png">
@@ -25,7 +28,8 @@
   <header class="site-nav">
     <nav class="nav-container" aria-label="Med-X">
       <a href="../zh-hant/index.html" class="brand">
-        <img src="../assets/img/icon-dark.png" alt="Med-X" width="28" height="28">
+        <img src="../assets/img/icon-dark.png" alt="Med-X" class="icon-dark" width="28" height="28">
+        <img src="../assets/img/icon-light.png" alt="Med-X" class="icon-light" width="28" height="28">
         <span>Med-X</span>
       </a>
       <ul class="nav-links">
@@ -35,6 +39,10 @@
         <li><a href="../zh-hant/privacy.html" class="active">隱私權政策</a></li>
       </ul>
       <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-label-light="切換至淺色外觀" data-label-dark="切換至深色外觀" aria-label="切換至淺色外觀" title="切換至淺色外觀">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+        </button>
         <div class="lang-switch" aria-label="語言"><a href="../privacy.html" lang="en">EN</a><a href="../zh-hans/privacy.html" lang="zh-Hans">简</a><a href="../zh-hant/privacy.html" class="active" lang="zh-Hant">繁</a></div>
         <a href="mailto:contact@yhxue.com" class="btn-nav-cta">聯絡我們</a>
       </div>
@@ -46,32 +54,32 @@
     <section class="doc-hero">
       <div class="hero-eyebrow"><span>法律資訊</span></div>
       <h1 class="doc-title">Med-X 隱私權政策</h1>
-      <div class="doc-intro"><p>生效日期：2026 年 11 月 24 日。Med-X 由 Yuhang XUE 營運。如有隱私問題或請求，請聯絡 <a href="mailto:contact@yhxue.com">contact@yhxue.com</a>。</p></div>
+      <div class="doc-intro"><p>生效日期：2026 年 12 月 17 日。Med-X 由 Yuhang XUE 營運。如有隱私問題或請求，請聯絡 <a href="mailto:contact@yhxue.com">contact@yhxue.com</a>。</p></div>
       <div class="version-card">
       <div class="version-head">
         <span class="version-badge">最新版本</span>
-        <span class="version-now">自 2026 年 11 月 24 日 起生效 · 版本 1.0.0</span>
+        <span class="version-now">自 2026 年 12 月 17 日 起生效 · 版本 1.0.1</span>
       </div>
       
       <details>
         <summary>版本歷史</summary>
-        <ul class="version-list"><li class="here"><span>自 2026 年 11 月 24 日 起生效 · 版本 1.0.0</span><span>目前閱讀的版本 · <a href="privacy-2026-11-24.html">封存</a></span></li></ul>
+        <ul class="version-list"><li class="here"><span>自 2026 年 12 月 17 日 起生效 · 版本 1.0.1</span><span>目前閱讀的版本 · <a href="privacy-2026-12-17.html">封存</a></span></li><li><span>生效時段：2026 年 11 月 24 日 – 2026 年 12 月 16 日 · 版本 1.0.0</span><a href="privacy-2026-11-24.html">2026 年 11 月 24 日</a></li></ul>
       </details>
     </div>
     </section>
     <div class="doc-layout">
       <nav class="doc-toc" aria-label="目錄">
         <h2>目錄</h2>
-        <ol><li><a href="#section-1">你的記錄</a></li><li><a href="#section-2">Apple Intelligence</a></li><li><a href="#section-3">Apple 健康</a></li><li><a href="#section-4">線上頁面</a></li><li><a href="#section-5">回饋與診斷</a></li><li><a href="#section-6">權限與保護</a></li><li><a href="#section-7">廣告與追蹤</a></li><li><a href="#section-8">保留與刪除</a></li><li><a href="#section-9">你的選擇</a></li><li><a href="#section-10">更新</a></li></ol>
+        <ol><li><a href="#section-1">你的記錄</a></li><li><a href="#section-2">Apple Intelligence 與本機模型</a></li><li><a href="#section-3">Apple 健康</a></li><li><a href="#section-4">線上頁面</a></li><li><a href="#section-5">回饋與診斷</a></li><li><a href="#section-6">權限與保護</a></li><li><a href="#section-7">廣告與追蹤</a></li><li><a href="#section-8">保留與刪除</a></li><li><a href="#section-9">你的選擇</a></li><li><a href="#section-10">更新</a></li></ol>
       </nav>
       <article class="doc-body">
         <section class="doc-section">
           <h2 id="section-1">你的記錄</h2>
-          <p>醫療報告、檢驗結果、趨勢、用藥、疫苗、家庭成員檔案、就診筆記、附件與設定皆儲存在你的裝置上。紙本報告、照片與 PDF 的辨識，以及依據你確認的修正進行學習，均於裝置完成；原始文件不會上傳用於辨識。</p>
+          <p>醫療報告、檢驗結果、趨勢、用藥、疫苗、家庭成員檔案、就診筆記、附件與設定皆儲存在你的裝置上。紙本報告、照片與 PDF 的辨識由內建本機模型與規則於裝置完成，並依據你確認的修正進行端側學習；原始文件不會上傳用於辨識。由於本機自動化模型可能出現辨識偏差或遺漏，請於儲存前逐項核對，並對儲存在裝置上的錄入內容負責。</p>
           
         </section><section class="doc-section">
-          <h2 id="section-2">Apple Intelligence</h2>
-          <p>如果你在相容裝置上於「設定」中開啟 Apple Intelligence，Med-X 會使用 Apple 的裝置端模型協助修正疑難報告項目並起草病史摘要。處理在裝置上完成，Med-X 不會為此將你的健康記錄傳送到我們的伺服器或其他第三方。你可以隨時於設定中關閉。</p>
+          <h2 id="section-2">Apple Intelligence 與本機模型</h2>
+          <p>Med-X 使用內建本機模型進行報告辨識與整理；如果你在相容裝置上於「設定」中開啟 Apple Intelligence，Med-X 還會呼叫 Apple 的裝置端模型協助修正疑難報告項目並起草病史摘要。上述處理均在裝置上完成，Med-X 不會為此將你的健康記錄傳送到我們的伺服器或其他第三方，你也可以隨時於設定中關閉 Apple Intelligence。請注意，Apple Intelligence 與本機模型在處理、辨識或總結資訊時皆可能出錯、遺漏或產生不準確的表述，你必須對照原始報告自行核驗所有內容，並對錄入、確認和儲存的記錄負責。</p>
           
         </section><section class="doc-section">
           <h2 id="section-3">Apple 健康</h2>
@@ -103,7 +111,7 @@
           
         </section><section class="doc-section">
           <h2 id="section-10">更新</h2>
-          <p>政策變更會在此發布並標註新的版本號與生效時段，過往版本會保留於「版本歷史」供查閱。你可隨時於「設定 › 關於 › 隱私權政策」開啟最新內容。</p>
+          <p>政策變更會線上發布並標註新的版本號與生效時段，過往版本會保留於「版本歷史」供查閱。當本政策或使用條款更新時，Med-X 會在 App 內展示最新文字並請你同意後再繼續使用。你可隨時於「設定 › 關於 › 隱私權政策」開啟最新內容。</p>
           
         </section>
       </article>
@@ -145,7 +153,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p class="footer-legal-text">Med-X 用於整理個人與家庭健康檔案並協助就診準備，不屬於醫療器材，亦不提供醫療診斷、治療方案或臨床決策依據。Apple、iPhone、iPad、Apple Watch、Face ID 與 Apple 健康為 Apple Inc. 的註冊商標。<br>版權所有 © 2026 Yuhang XUE。保留所有權利。</p>
+        <p class="footer-legal-text">Med-X 用於整理個人與家庭健康檔案並協助就診準備，不屬於醫療器材，亦不提供醫療診斷、治療方案或臨床決策依據。本機模型與 Apple Intelligence 在辨識、整理或總結時皆可能出錯，請務必對照原始報告核對並對錄入內容負責。Apple、iPhone、iPad、Apple Watch、Face ID 與 Apple 健康為 Apple Inc. 的註冊商標。<br>版權所有 © 2026 Yuhang XUE。保留所有權利。</p>
         <div class="footer-lang-row">
           <a href="../index.html">English</a> ·
           <a href="../zh-hans/index.html">简体中文</a> ·

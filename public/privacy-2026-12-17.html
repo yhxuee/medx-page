@@ -3,21 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <script>try{var t=localStorage.getItem('medx-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <script src="assets/site.js" defer></script>
   <title>Med-X Privacy Policy</title>
-  <meta name="description" content="How Med-X handles your medical records, Apple Health, Apple Intelligence, and optional feedback diagnostics.">
-  <link rel="canonical" href="https://med-x.org/privacy.html">
-  <link rel="alternate" hreflang="en" href="https://med-x.org/privacy.html">
-  <link rel="alternate" hreflang="zh-Hans" href="https://med-x.org/zh-hans/privacy.html">
-  <link rel="alternate" hreflang="zh-Hant" href="https://med-x.org/zh-hant/privacy.html">
-  <link rel="alternate" hreflang="x-default" href="https://med-x.org/privacy.html">
+  <meta name="description" content="How Med-X handles your medical records, on-device local models, Apple Intelligence, Apple Health, and optional feedback diagnostics.">
+  <link rel="canonical" href="https://med-x.org/privacy-2026-12-17.html">
+  <link rel="alternate" hreflang="en" href="https://med-x.org/privacy-2026-12-17.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://med-x.org/zh-hans/privacy-2026-12-17.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://med-x.org/zh-hant/privacy-2026-12-17.html">
+  <link rel="alternate" hreflang="x-default" href="https://med-x.org/privacy-2026-12-17.html">
   <link rel="icon" type="image/png" href="assets/img/icon-dark.png">
   <link rel="apple-touch-icon" href="assets/img/icon-dark.png">
   <meta property="og:title" content="Med-X Privacy Policy">
-  <meta property="og:description" content="How Med-X handles your medical records, Apple Health, Apple Intelligence, and optional feedback diagnostics.">
+  <meta property="og:description" content="How Med-X handles your medical records, on-device local models, Apple Intelligence, Apple Health, and optional feedback diagnostics.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://med-x.org/privacy.html">
+  <meta property="og:url" content="https://med-x.org/privacy-2026-12-17.html">
   <meta property="og:image" content="https://med-x.org/assets/img/icon-dark.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -25,7 +28,8 @@
   <header class="site-nav">
     <nav class="nav-container" aria-label="Med-X">
       <a href="index.html" class="brand">
-        <img src="assets/img/icon-dark.png" alt="Med-X" width="28" height="28">
+        <img src="assets/img/icon-dark.png" alt="Med-X" class="icon-dark" width="28" height="28">
+        <img src="assets/img/icon-light.png" alt="Med-X" class="icon-light" width="28" height="28">
         <span>Med-X</span>
       </a>
       <ul class="nav-links">
@@ -35,7 +39,11 @@
         <li><a href="privacy.html" class="active">Privacy Policy</a></li>
       </ul>
       <div class="nav-actions">
-        <div class="lang-switch" aria-label="Language"><a href="privacy.html" class="active" lang="en">EN</a><a href="zh-hans/privacy.html" lang="zh-Hans">简</a><a href="zh-hant/privacy.html" lang="zh-Hant">繁</a></div>
+        <button type="button" class="theme-toggle" data-label-light="Switch to light appearance" data-label-dark="Switch to dark appearance" aria-label="Switch to light appearance" title="Switch to light appearance">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+        </button>
+        <div class="lang-switch" aria-label="Language"><a href="privacy-2026-12-17.html" class="active" lang="en">EN</a><a href="zh-hans/privacy-2026-12-17.html" lang="zh-Hans">简</a><a href="zh-hant/privacy-2026-12-17.html" lang="zh-Hant">繁</a></div>
         <a href="mailto:contact@yhxue.com" class="btn-nav-cta">Contact</a>
       </div>
     </nav>
@@ -46,32 +54,32 @@
     <section class="doc-hero">
       <div class="hero-eyebrow"><span>Legal</span></div>
       <h1 class="doc-title">Med-X Privacy Policy</h1>
-      <div class="doc-intro"><p>Effective 24 November 2026. Med-X is operated by Yuhang XUE. Contact <a href="mailto:contact@yhxue.com">contact@yhxue.com</a> with privacy questions or requests.</p></div>
+      <div class="doc-intro"><p>Effective 17 December 2026. Med-X is operated by Yuhang XUE. Contact <a href="mailto:contact@yhxue.com">contact@yhxue.com</a> with privacy questions or requests.</p></div>
       <div class="version-card">
       <div class="version-head">
         <span class="version-badge">Newest</span>
-        <span class="version-now">Effective from 24 Nov 2026 · Version 1.0.0</span>
+        <span class="version-now">Effective from 17 Dec 2026 · Version 1.0.1</span>
       </div>
-      
+      <p class="version-newest"><a href="privacy.html">Open the live policy page →</a></p>
       <details>
         <summary>Version history</summary>
-        <ul class="version-list"><li class="here"><span>Effective from 24 Nov 2026 · Version 1.0.0</span><span>You are reading this version · <a href="privacy-2026-11-24.html">Snapshot</a></span></li></ul>
+        <ul class="version-list"><li class="here"><span>Effective from 17 Dec 2026 · Version 1.0.1</span><span>Permanent snapshot of this version</span></li><li><span>Effective 24 Nov 2026 – 16 Dec 2026 · Version 1.0.0</span><a href="privacy-2026-11-24.html">24 Nov 2026</a></li></ul>
       </details>
     </div>
     </section>
     <div class="doc-layout">
       <nav class="doc-toc" aria-label="Contents">
         <h2>Contents</h2>
-        <ol><li><a href="#section-1">Your records</a></li><li><a href="#section-2">Apple Intelligence</a></li><li><a href="#section-3">Apple Health</a></li><li><a href="#section-4">Online pages</a></li><li><a href="#section-5">Feedback and diagnostics</a></li><li><a href="#section-6">Permissions and protection</a></li><li><a href="#section-7">Advertising and tracking</a></li><li><a href="#section-8">Retention and deletion</a></li><li><a href="#section-9">Your choices</a></li><li><a href="#section-10">Updates</a></li></ol>
+        <ol><li><a href="#section-1">Your records</a></li><li><a href="#section-2">Apple Intelligence and local models</a></li><li><a href="#section-3">Apple Health</a></li><li><a href="#section-4">Online pages</a></li><li><a href="#section-5">Feedback and diagnostics</a></li><li><a href="#section-6">Permissions and protection</a></li><li><a href="#section-7">Advertising and tracking</a></li><li><a href="#section-8">Retention and deletion</a></li><li><a href="#section-9">Your choices</a></li><li><a href="#section-10">Updates</a></li></ol>
       </nav>
       <article class="doc-body">
         <section class="doc-section">
           <h2 id="section-1">Your records</h2>
-          <p>Medical reports, lab results, trends, medicines, vaccinations, family profiles, visit notes, attachments, and settings are stored on your device. Reading paper reports, photos, and PDFs, and learning from corrections you confirm, happen on your device; your original documents are never uploaded.</p>
+          <p>Medical reports, lab results, trends, medicines, vaccinations, family profiles, visit notes, attachments, and settings are stored on your device. Built-in on-device local models and rules process paper reports, photos, PDFs, and confirmed corrections locally without uploading your original documents. Because automated local models can make mistakes or omissions, you must review and confirm entries before saving and remain responsible for the records saved on your device.</p>
           
         </section><section class="doc-section">
-          <h2 id="section-2">Apple Intelligence</h2>
-          <p>If you turn on Apple Intelligence in Settings on a supported device, Med-X uses Apple’s on-device model to help repair unclear report entries and draft a concise history summary. Processing stays on your device, and Med-X does not send your health records to our servers or any third party for it. You can turn Apple Intelligence off in Settings at any time.</p>
+          <h2 id="section-2">Apple Intelligence and local models</h2>
+          <p>Med-X uses built-in local models for report reading and organization, and on supported devices you can optionally turn on Apple Intelligence in Settings to help repair unclear report entries and draft a concise history summary. All processing stays on your device, and Med-X does not send your health records to our servers or any third party for it; you can turn Apple Intelligence off in Settings at any time. Both Apple Intelligence and local models can make mistakes, misread values or text, omit details, or produce inaccurate summaries, so you must independently verify all processed or summarized information against your original reports and remain responsible for all entered and saved records.</p>
           
         </section><section class="doc-section">
           <h2 id="section-3">Apple Health</h2>
@@ -103,7 +111,7 @@
           
         </section><section class="doc-section">
           <h2 id="section-10">Updates</h2>
-          <p>When this policy changes, we publish the updated version here with a new version number and effective period, and keep earlier versions accessible under Version history. You can open the current policy anytime from Settings › About › Privacy Policy.</p>
+          <p>When this policy changes, we publish the updated version online with a new version number and effective period, and keep earlier versions accessible under Version history. Med-X also shows the updated text in the app and asks you to agree before continuing. You can open the current policy anytime from Settings › About › Privacy Policy.</p>
           
         </section>
       </article>
@@ -145,7 +153,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p class="footer-legal-text">Med-X organizes personal health records and helps you prepare for medical visits. It does not provide medical diagnosis, treatment advice, or clinical clearance. Apple, iPhone, iPad, Apple Watch, Face ID, and Apple Health are trademarks of Apple Inc.<br>Copyright © 2026 Yuhang XUE. All rights reserved.</p>
+        <p class="footer-legal-text">Med-X organizes personal health records and helps you prepare for medical visits. It does not provide medical diagnosis, treatment advice, or clinical clearance. Automated local models and Apple Intelligence can make mistakes; always verify extracted values and summaries against your original documents. Apple, iPhone, iPad, Apple Watch, Face ID, and Apple Health are trademarks of Apple Inc.<br>Copyright © 2026 Yuhang XUE. All rights reserved.</p>
         <div class="footer-lang-row">
           <a href="index.html">English</a> ·
           <a href="zh-hans/index.html">简体中文</a> ·

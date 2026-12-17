@@ -3,21 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <script>try{var t=localStorage.getItem('medx-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <script src="assets/site.js" defer></script>
   <title>Med-X Terms of Use</title>
-  <meta name="description" content="Terms governing your use of Med-X, medical disclaimer, record review responsibilities, and support contact.">
-  <link rel="canonical" href="https://med-x.org/terms.html">
-  <link rel="alternate" hreflang="en" href="https://med-x.org/terms.html">
-  <link rel="alternate" hreflang="zh-Hans" href="https://med-x.org/zh-hans/terms.html">
-  <link rel="alternate" hreflang="zh-Hant" href="https://med-x.org/zh-hant/terms.html">
-  <link rel="alternate" hreflang="x-default" href="https://med-x.org/terms.html">
+  <meta name="description" content="Terms governing your use of Med-X, medical disclaimer, AI and local model verification duties, and support contact.">
+  <link rel="canonical" href="https://med-x.org/terms-2026-12-17.html">
+  <link rel="alternate" hreflang="en" href="https://med-x.org/terms-2026-12-17.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://med-x.org/zh-hans/terms-2026-12-17.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://med-x.org/zh-hant/terms-2026-12-17.html">
+  <link rel="alternate" hreflang="x-default" href="https://med-x.org/terms-2026-12-17.html">
   <link rel="icon" type="image/png" href="assets/img/icon-dark.png">
   <link rel="apple-touch-icon" href="assets/img/icon-dark.png">
   <meta property="og:title" content="Med-X Terms of Use">
-  <meta property="og:description" content="Terms governing your use of Med-X, medical disclaimer, record review responsibilities, and support contact.">
+  <meta property="og:description" content="Terms governing your use of Med-X, medical disclaimer, AI and local model verification duties, and support contact.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://med-x.org/terms.html">
+  <meta property="og:url" content="https://med-x.org/terms-2026-12-17.html">
   <meta property="og:image" content="https://med-x.org/assets/img/icon-dark.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -25,7 +28,8 @@
   <header class="site-nav">
     <nav class="nav-container" aria-label="Med-X">
       <a href="index.html" class="brand">
-        <img src="assets/img/icon-dark.png" alt="Med-X" width="28" height="28">
+        <img src="assets/img/icon-dark.png" alt="Med-X" class="icon-dark" width="28" height="28">
+        <img src="assets/img/icon-light.png" alt="Med-X" class="icon-light" width="28" height="28">
         <span>Med-X</span>
       </a>
       <ul class="nav-links">
@@ -35,7 +39,11 @@
         <li><a href="privacy.html">Privacy Policy</a></li>
       </ul>
       <div class="nav-actions">
-        <div class="lang-switch" aria-label="Language"><a href="terms.html" class="active" lang="en">EN</a><a href="zh-hans/terms.html" lang="zh-Hans">简</a><a href="zh-hant/terms.html" lang="zh-Hant">繁</a></div>
+        <button type="button" class="theme-toggle" data-label-light="Switch to light appearance" data-label-dark="Switch to dark appearance" aria-label="Switch to light appearance" title="Switch to light appearance">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+        </button>
+        <div class="lang-switch" aria-label="Language"><a href="terms-2026-12-17.html" class="active" lang="en">EN</a><a href="zh-hans/terms-2026-12-17.html" lang="zh-Hans">简</a><a href="zh-hant/terms-2026-12-17.html" lang="zh-Hant">繁</a></div>
         <a href="mailto:contact@yhxue.com" class="btn-nav-cta">Contact</a>
       </div>
     </nav>
@@ -46,23 +54,23 @@
     <section class="doc-hero">
       <div class="hero-eyebrow"><span>Legal</span></div>
       <h1 class="doc-title">Med-X Terms of Use</h1>
-      <div class="doc-intro"><p>Updated 24 November 2026. Operated by Yuhang XUE.</p></div>
+      <div class="doc-intro"><p>Updated 17 December 2026. Operated by Yuhang XUE.</p></div>
       <div class="version-card">
       <div class="version-head">
         <span class="version-badge">Newest</span>
-        <span class="version-now">Effective from 24 Nov 2026 · Version 1.0.0</span>
+        <span class="version-now">Effective from 17 Dec 2026 · Version 1.0.1</span>
       </div>
-      
+      <p class="version-newest"><a href="terms.html">Open the live policy page →</a></p>
       <details>
         <summary>Version history</summary>
-        <ul class="version-list"><li class="here"><span>Effective from 24 Nov 2026 · Version 1.0.0</span><span>You are reading this version · <a href="terms-2026-11-24.html">Snapshot</a></span></li></ul>
+        <ul class="version-list"><li class="here"><span>Effective from 17 Dec 2026 · Version 1.0.1</span><span>Permanent snapshot of this version</span></li><li><span>Effective 24 Nov 2026 – 16 Dec 2026 · Version 1.0.0</span><a href="terms-2026-11-24.html">24 Nov 2026</a></li></ul>
       </details>
     </div>
     </section>
     <div class="doc-layout">
       <nav class="doc-toc" aria-label="Contents">
         <h2>Contents</h2>
-        <ol><li><a href="#section-1">Use of Med-X</a></li><li><a href="#section-2">Not medical advice</a></li><li><a href="#section-3">Checking your records</a></li><li><a href="#section-4">Your device and backups</a></li><li><a href="#section-5">Exported and shared information</a></li><li><a href="#section-6">Availability and rights</a></li><li><a href="#section-7">Updates and support</a></li></ol>
+        <ol><li><a href="#section-1">Use of Med-X</a></li><li><a href="#section-2">Not medical advice</a></li><li><a href="#section-3">AI, local models, and verifying your records</a></li><li><a href="#section-4">Your device and backups</a></li><li><a href="#section-5">Exported and shared information</a></li><li><a href="#section-6">Availability and rights</a></li><li><a href="#section-7">Updates and support</a></li></ol>
       </nav>
       <article class="doc-body">
         <section class="doc-section">
@@ -74,8 +82,8 @@
           <p>Med-X is a personal health-record organizer and visit-preparation tool. It is not a medical device and does not provide medical diagnosis, treatment recommendations, drug dosing, or clinical clearance. In a medical emergency, contact local emergency services immediately.</p>
           
         </section><section class="doc-section">
-          <h2 id="section-3">Checking your records</h2>
-          <p>Automated reading of printed reports, unit conversions, trend summaries, vaccine schedule reminders, and optional Apple Intelligence summaries are provided to help you organize information and may occasionally contain errors or omissions. Always compare recognized values against your original reports and consult a qualified clinician before making health decisions.</p>
+          <h2 id="section-3">AI, local models, and verifying your records</h2>
+          <p>Med-X uses on-device local models (for OCR, report parsing, classification, unit conversion, trend summaries, and vaccine schedule reminders) and optional Apple Intelligence to read, organize, and summarize medical documents and health history. Both Apple Intelligence and local models can make mistakes—such as misreading numbers, decimal points, units, reference ranges, dates, or diagnoses, omitting findings, or producing inaccurate or incomplete summaries. You must independently verify every recognized item, conversion, and summary against your original reports before saving or relying on it, and you are solely responsible for the accuracy and completeness of all information you enter, confirm, or share. Always consult a qualified clinician before making health decisions.</p>
           
         </section><section class="doc-section">
           <h2 id="section-4">Your device and backups</h2>
@@ -91,7 +99,7 @@
           
         </section><section class="doc-section">
           <h2 id="section-7">Updates and support</h2>
-          <p>Revised terms are published here with an updated version number and effective period, with prior versions available in Version history. For support or feedback, contact <a href="mailto:contact@yhxue.com">contact@yhxue.com</a> and share only the information needed to help with your question.</p>
+          <p>Revised terms are published online with an updated version number and effective period, with prior versions available in Version history. When these terms or the Privacy Policy change, Med-X shows the updated text in the app and asks you to agree before continuing to use it. For support or feedback, contact <a href="mailto:contact@yhxue.com">contact@yhxue.com</a> and share only the information needed to help with your question.</p>
           
         </section>
       </article>
@@ -133,7 +141,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p class="footer-legal-text">Med-X organizes personal health records and helps you prepare for medical visits. It does not provide medical diagnosis, treatment advice, or clinical clearance. Apple, iPhone, iPad, Apple Watch, Face ID, and Apple Health are trademarks of Apple Inc.<br>Copyright © 2026 Yuhang XUE. All rights reserved.</p>
+        <p class="footer-legal-text">Med-X organizes personal health records and helps you prepare for medical visits. It does not provide medical diagnosis, treatment advice, or clinical clearance. Automated local models and Apple Intelligence can make mistakes; always verify extracted values and summaries against your original documents. Apple, iPhone, iPad, Apple Watch, Face ID, and Apple Health are trademarks of Apple Inc.<br>Copyright © 2026 Yuhang XUE. All rights reserved.</p>
         <div class="footer-lang-row">
           <a href="index.html">English</a> ·
           <a href="zh-hans/index.html">简体中文</a> ·

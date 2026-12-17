@@ -1,0 +1,9 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-SpRMA/oTj+PXMvXVtc0LgvXoQOrgokz8aRoKRZ5Retg='; img-src 'self'; font-src 'self' https://fonts.gstatic.com; style-src 'self' https://fonts.googleapis.com; base-uri 'none'; frame-ancestors 'none'; form-action 'none'
+  Cache-Control: public, max-age=300, no-transform
+
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, no-transform
